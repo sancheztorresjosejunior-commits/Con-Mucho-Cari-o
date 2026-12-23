@@ -9,7 +9,8 @@ st.set_page_config(
     layout="centered"
 )
 
-frase = "AQUÍ ESCRIBE TU FRASE"
+frase = "TE AMO MAMA"
+
 
 svg = """
 <svg viewBox="0 0 900 700"
